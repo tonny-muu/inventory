@@ -1,11 +1,9 @@
-node_modules/
+﻿node_modules/
 frontend/build/
 .env
 .env.*
-*.log
-*.bak
 *.sql
-.vscode/
+*.log
 files-for-claude.txt
-backend/config.php
+files.txt
 backend/config/config.php

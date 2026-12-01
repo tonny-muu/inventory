@@ -4,7 +4,7 @@ return [
         'host'    => 'localhost',
         'name'    => 'stationery_bank',
         'user'    => 'sb_user',
-        'pass'    => 'CHANGE_ME',
+        'pass'    => 'mujurizi',
         'charset' => 'utf8mb4',
     ],
     'app' => [
